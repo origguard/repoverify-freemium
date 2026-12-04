@@ -1,0 +1,915 @@
+{
+  "generatedAt": "2026-12-04T17:51:25-05:00",
+  "tier": "FREEMIUM_PUBLIC",
+  "census": {
+    "cohortId": null,
+    "inputs": 485,
+    "indexed": 485,
+    "attempted": 33,
+    "unattempted": 452,
+    "ghosts": 2,
+    "duplicates": 0,
+    "resolved": 31,
+    "staticScanned": 31,
+    "osvQueried": 25,
+    "coveragePass": 21,
+    "verifiedWithEvidence": 1,
+    "verifiedAsResolved": 1,
+    "verifiedAsNamed": 1,
+    "passBreakdown": {
+      "passCoverage": 21,
+      "blockedFindingsOnly": 0,
+      "blockedAdvisoriesOnly": 13,
+      "blockedBoth": 7,
+      "deniedCritical": 0,
+      "verifiedAsResolved": 1,
+      "accounted": 21,
+      "exactSum": true
+    },
+    "probeOutcomes": [
+      {
+        "origin": null,
+        "cause": null,
+        "cnt": 1
+      },
+      {
+        "origin": "repo",
+        "cause": "NO_LOCKFILE",
+        "cnt": 4
+      }
+    ],
+    "attritionEvents": 31,
+    "chainSummary": "inputs=485 attempted=33 unattempted=452 ghosts=2 resolved=31 static=31 osv=25 pass=21 verified=1 (named=1)"
+  },
+  "publishedClaim": "Sur 485 entrées revendiquées, 33 ont été examinées. 2 fantômes confirmés (404), 31 résolus par id canonique, 31 scannés sur leurs manifestes et lockfiles, 25 interrogés contre OSV, 21 satisfont la couverture transitive complète avec dénominateur réconcilié. 1 dépôt satisfait la chaîne entière : 181 dépendances externes résolues depuis uv.lock, 181 interrogées, 181 répondues, aucun finding statique, aucun avis OSV, ancre registre concordante. Le mécanisme de requête est validé par témoin positif (requests 2.19.0 → 10 avis). 452 entrées ne sont pas encore examinées. Le code source n'a pas été lu. Les dépôts polyglotes ne sont pas garantis sur l'union distincte de leurs écosystèmes sans lockfile.",
+  "items": [
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "01-ai/Yi",
+      "repoId": 713967573,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 1,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": "repo",
+      "probeCause": "NO_LOCKFILE",
+      "socialAdvisoryOnly": {
+        "stars": 7832,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=01-ai%2FYi",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%2001-ai%2FYi&repo=01-ai%2FYi&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "0xPlaygrounds/rig",
+      "repoId": 810861466,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "Cargo.lock",
+      "packagesResolved": 1666,
+      "packagesAnswered": 1666,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 9166,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=0xPlaygrounds%2Frig",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%200xPlaygrounds%2Frig&repo=0xPlaygrounds%2Frig&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "1jehuang/jcode",
+      "repoId": 1128204614,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "Cargo.lock",
+      "packagesResolved": 1010,
+      "packagesAnswered": 1010,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 21858,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=1jehuang%2Fjcode",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%201jehuang%2Fjcode&repo=1jehuang%2Fjcode&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "AIPentest/CyberStrikeAI",
+      "repoId": 1092279475,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "go.sum",
+      "packagesResolved": 227,
+      "packagesAnswered": 227,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 8778,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=AIPentest%2FCyberStrikeAI",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20AIPentest%2FCyberStrikeAI&repo=AIPentest%2FCyberStrikeAI&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "AUTOMATIC1111/stable-diffusion-webui",
+      "repoId": 527591471,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 4,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": "repo",
+      "probeCause": "NO_LOCKFILE",
+      "socialAdvisoryOnly": {
+        "stars": 165329,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=AUTOMATIC1111%2Fstable-diffusion-webui",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20AUTOMATIC1111%2Fstable-diffusion-webui&repo=AUTOMATIC1111%2Fstable-diffusion-webui&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "Aider-AI/aider",
+      "repoId": 638629097,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 99,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": "repo",
+      "probeCause": "NO_LOCKFILE",
+      "socialAdvisoryOnly": {
+        "stars": 50160,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=Aider-AI%2Faider",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20Aider-AI%2Faider&repo=Aider-AI%2Faider&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "AlexsJones/llmfit",
+      "repoId": 1158588224,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "Cargo.lock",
+      "packagesResolved": 660,
+      "packagesAnswered": 660,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 39051,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=AlexsJones%2Fllmfit",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20AlexsJones%2Fllmfit&repo=AlexsJones%2Fllmfit&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "ArchiveBox/ArchiveBox",
+      "repoId": 90356372,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "uv.lock",
+      "packagesResolved": 202,
+      "packagesAnswered": 202,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 29050,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=ArchiveBox%2FArchiveBox",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20ArchiveBox%2FArchiveBox&repo=ArchiveBox%2FArchiveBox&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "BloopAI/vibe-kanban",
+      "repoId": 1002125012,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "Cargo.lock",
+      "packagesResolved": 2083,
+      "packagesAnswered": 2083,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 28720,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=BloopAI%2Fvibe-kanban",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20BloopAI%2Fvibe-kanban&repo=BloopAI%2Fvibe-kanban&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "BoundaryML/baml",
+      "repoId": 701494311,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "go.sum",
+      "packagesResolved": 2846,
+      "packagesAnswered": 2846,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 9516,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=BoundaryML%2Fbaml",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20BoundaryML%2Fbaml&repo=BoundaryML%2Fbaml&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "ChatGPTNextWeb/NextChat",
+      "repoId": 612344730,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "yarn.lock",
+      "packagesResolved": 1145,
+      "packagesAnswered": 1145,
+      "advisoryDetected": true,
+      "staticFindingDetected": true,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 88970,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=ChatGPTNextWeb%2FNextChat",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20ChatGPTNextWeb%2FNextChat&repo=ChatGPTNextWeb%2FNextChat&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "repoId": 1054793726,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "package-lock.json",
+      "packagesResolved": 470,
+      "packagesAnswered": 470,
+      "advisoryDetected": true,
+      "staticFindingDetected": true,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 58036,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=ChromeDevTools%2Fchrome-devtools-mcp",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20ChromeDevTools%2Fchrome-devtools-mcp&repo=ChromeDevTools%2Fchrome-devtools-mcp&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "ClickHouse/ClickHouse",
+      "repoId": 60246359,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 0,
+      "advisoryDetected": false,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 50979,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=ClickHouse%2FClickHouse",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20ClickHouse%2FClickHouse&repo=ClickHouse%2FClickHouse&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "CompVis/stable-diffusion",
+      "repoId": 523379232,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 0,
+      "advisoryDetected": false,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 73575,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=CompVis%2Fstable-diffusion",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20CompVis%2Fstable-diffusion&repo=CompVis%2Fstable-diffusion&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "ComposioHQ/composio",
+      "repoId": 762304524,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "pnpm-lock.yaml",
+      "packagesResolved": 1157,
+      "packagesAnswered": 1157,
+      "advisoryDetected": true,
+      "staticFindingDetected": true,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 31148,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=ComposioHQ%2Fcomposio",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20ComposioHQ%2Fcomposio&repo=ComposioHQ%2Fcomposio&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "CopilotKit/CopilotKit",
+      "repoId": 655515393,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "pnpm-lock.yaml",
+      "packagesResolved": 4917,
+      "packagesAnswered": 4917,
+      "advisoryDetected": true,
+      "staticFindingDetected": true,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 38775,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=CopilotKit%2FCopilotKit",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20CopilotKit%2FCopilotKit&repo=CopilotKit%2FCopilotKit&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "Crosstalk-Solutions/project-nomad",
+      "repoId": 1007827531,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 0,
+      "advisoryDetected": false,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 43891,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=Crosstalk-Solutions%2Fproject-nomad",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20Crosstalk-Solutions%2Fproject-nomad&repo=Crosstalk-Solutions%2Fproject-nomad&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "DLR-RM/stable-baselines3",
+      "repoId": 261372860,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 0,
+      "advisoryDetected": false,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 14024,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=DLR-RM%2Fstable-baselines3",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20DLR-RM%2Fstable-baselines3&repo=DLR-RM%2Fstable-baselines3&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "DayuanJiang/next-ai-draw-io",
+      "repoId": 953521037,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "package-lock.json",
+      "packagesResolved": 1113,
+      "packagesAnswered": 1113,
+      "advisoryDetected": true,
+      "staticFindingDetected": true,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 37024,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=DayuanJiang%2Fnext-ai-draw-io",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20DayuanJiang%2Fnext-ai-draw-io&repo=DayuanJiang%2Fnext-ai-draw-io&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "EleutherAI/the-pile",
+      "repoId": 290621741,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 0,
+      "advisoryDetected": false,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 1680,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=EleutherAI%2Fthe-pile",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20EleutherAI%2Fthe-pile&repo=EleutherAI%2Fthe-pile&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "EricLBuehler/mistral.rs",
+      "repoId": 763774926,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "Cargo.lock",
+      "packagesResolved": 857,
+      "packagesAnswered": 857,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 7847,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=EricLBuehler%2Fmistral.rs",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20EricLBuehler%2Fmistral.rs&repo=EricLBuehler%2Fmistral.rs&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "Eventual-Inc/Daft",
+      "repoId": 485548415,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "Cargo.lock",
+      "packagesResolved": 950,
+      "packagesAnswered": 950,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 5852,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=Eventual-Inc%2FDaft",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20Eventual-Inc%2FDaft&repo=Eventual-Inc%2FDaft&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "Farama-Foundation/Gymnasium",
+      "repoId": 534011733,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 0,
+      "advisoryDetected": false,
+      "staticFindingDetected": false,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 12834,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=Farama-Foundation%2FGymnasium",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20Farama-Foundation%2FGymnasium&repo=Farama-Foundation%2FGymnasium&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "Fission-AI/OpenSpec",
+      "repoId": 1032459340,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "pnpm-lock.yaml",
+      "packagesResolved": 295,
+      "packagesAnswered": 295,
+      "advisoryDetected": true,
+      "staticFindingDetected": true,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 75100,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=Fission-AI%2FOpenSpec",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20Fission-AI%2FOpenSpec&repo=Fission-AI%2FOpenSpec&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "FoundationAgents/MetaGPT",
+      "repoId": 660551251,
+      "verdict": "INDETERMINATE",
+      "coverageGate": "NO_LOCKFILE",
+      "lockfileUsed": null,
+      "packagesResolved": null,
+      "packagesAnswered": 39,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": "repo",
+      "probeCause": "NO_LOCKFILE",
+      "socialAdvisoryOnly": {
+        "stars": 71330,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=FoundationAgents%2FMetaGPT",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20FoundationAgents%2FMetaGPT&repo=FoundationAgents%2FMetaGPT&gate=NO_LOCKFILE"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "Gaurav-Gosain/tuios",
+      "repoId": 1051789550,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "go.sum",
+      "packagesResolved": 98,
+      "packagesAnswered": 98,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 6562,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=Gaurav-Gosain%2Ftuios",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20Gaurav-Gosain%2Ftuios&repo=Gaurav-Gosain%2Ftuios&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "Gentleman-Programming/engram",
+      "repoId": 1159234860,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "go.sum",
+      "packagesResolved": 89,
+      "packagesAnswered": 89,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 8215,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=Gentleman-Programming%2Fengram",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20Gentleman-Programming%2Fengram&repo=Gentleman-Programming%2Fengram&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "Gentleman-Programming/gentle-ai",
+      "repoId": 1168900408,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "go.sum",
+      "packagesResolved": 58,
+      "packagesAnswered": 58,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "UNANCHORED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 9329,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=Gentleman-Programming%2Fgentle-ai",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20Gentleman-Programming%2Fgentle-ai&repo=Gentleman-Programming%2Fgentle-ai&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "GetStream/Agents",
+      "repoId": 1036205124,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "uv.lock",
+      "packagesResolved": 388,
+      "packagesAnswered": 388,
+      "advisoryDetected": true,
+      "staticFindingDetected": false,
+      "identityStatus": "REDIRECTED",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 8216,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=GetStream%2FAgents",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20GetStream%2FAgents&repo=GetStream%2FAgents&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "OpenHands/OpenHands",
+      "repoId": 771302083,
+      "verdict": "WARN",
+      "coverageGate": "PASS",
+      "lockfileUsed": "package-lock.json",
+      "packagesResolved": 1369,
+      "packagesAnswered": 1369,
+      "advisoryDetected": true,
+      "staticFindingDetected": true,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 93680,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=OpenHands%2FOpenHands",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20OpenHands%2FOpenHands&repo=OpenHands%2FOpenHands&gate=PASS"
+      },
+      "premiumAvailable": true
+    },
+    {
+      "tier": "FREEMIUM_PUBLIC",
+      "fullName": "The-PR-Agent/pr-agent",
+      "repoId": 662766482,
+      "verdict": "ALLOW",
+      "coverageGate": "PASS",
+      "lockfileUsed": "uv.lock",
+      "packagesResolved": 181,
+      "packagesAnswered": 181,
+      "advisoryDetected": false,
+      "staticFindingDetected": false,
+      "identityStatus": "CANONICAL_MATCH",
+      "probeOrigin": null,
+      "probeCause": null,
+      "socialAdvisoryOnly": {
+        "stars": 16341,
+        "upvotes": 0,
+        "downvotes": 0,
+        "openDisputes": 0,
+        "note": "Les signaux communautaires n'altèrent jamais le verdict mécanique I1-I10."
+      },
+      "communityLinks": {
+        "starIndexUrl": "https://github.com/origguard/repoverify-freemium/stargazers",
+        "discussionEvalUrl": "https://github.com/origguard/repoverify-freemium/discussions/categories/evaluations?discussions_q=The-PR-Agent%2Fpr-agent",
+        "disputeIssueUrl": "https://github.com/origguard/repoverify-freemium/issues/new?template=dispute-probe.yml&title=%5BDISPUTE%5D%20The-PR-Agent%2Fpr-agent&repo=The-PR-Agent%2Fpr-agent&gate=PASS"
+      },
+      "premiumAvailable": true
+    }
+  ]
+}

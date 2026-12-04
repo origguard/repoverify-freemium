@@ -1,0 +1,36 @@
+name: "⚖️ Contester une sonde ou soumettre une ancre (Preuve exigée)"
+description: "Soumettre un chemin de lockfile imbriqué ou une URL de registre PyPI/npm/crates.io vérifiable (Invariant I11)."
+title: "[DISPUTE] "
+labels: ["dispute-proof", "golden-set-candidate"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: "Dépôt GitHub (owner/name)"
+      placeholder: "ex: FoundationAgents/MetaGPT"
+    validations:
+      required: true
+  - type: dropdown
+    id: claim_type
+    attributes:
+      label: "Type de preuve soumise"
+      options:
+        - missing_lockfile_path
+        - registry_anchor_url
+        - false_positive_advisory
+    validations:
+      required: true
+  - type: input
+    id: artifact_proof
+    attributes:
+      label: "Artefact vérifiable (chemin exact du lockfile, URL registre ou ID GHSA/RUSTSEC)"
+      description: "Attention : toute soumission sans artefact vérifiable par script est rejetée automatiquement par C-33."
+      placeholder: "ex: backend/uv.lock ou https://pypi.org/pypi/pr-agent"
+    validations:
+      required: true
+  - type: textarea
+    id: usage_receipt
+    attributes:
+      label: "Reçu d'exécution locale Proof-of-Use (node verify-local.mjs <lockfile>)"
+      description: "Optionnel mais recommandé (C-34) : collez ici la sortie de `node verify-local.mjs <votre-lockfile> --repo=<owner/name>` pour certifier votre avis par empreinte SHA-256."
+      placeholder: '{"schema":"REPOVERIFY_PROOF_OF_USE_V1", ...}'
